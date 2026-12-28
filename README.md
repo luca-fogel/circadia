@@ -214,7 +214,7 @@ unaffected.
 See [CONTRIBUTING.md](CONTRIBUTING.md). The engine is the part most likely to have
 a bug you have hit too, and it is the part you can test in a tenth of a second.
 
-## Licence
+## License
 
 [GPL-3.0](LICENSE). Timeshifter is a trademark of Timeshifter, Inc.; this project
 is not affiliated with them.
